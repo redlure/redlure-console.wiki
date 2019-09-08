@@ -6,6 +6,7 @@ pip3 install pipenv
 git clone https://github.com/redlure/redlure-server.git
 cd redlure-server
 pipenv install
+pipenv shell
 ./redlure-server.py
 ```
 # SSL
