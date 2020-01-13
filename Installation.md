@@ -1,5 +1,5 @@
 # Installing Redlure Server
-Redlure's server requires Python3.7 and `pipenv` is used to manage dependencies. The server's functionality does not require root privileges to run but may need them to access custom SSL certs or listen on the desired port. To install the server on your system run the following commands:
+Requires Python3.7 and uses `pipenv` to manage dependencies. The server's functionality does not require root privileges to run but may need them to access custom SSL certs or listen on the desired port. To install the server on your system run the following commands:
 
 ```
 pip3 install pipenv
