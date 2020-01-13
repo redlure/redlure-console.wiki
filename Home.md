@@ -4,7 +4,7 @@
 #### Components
 [Workspaces](Installation)                
 [Domains & Servers](Domains-&-Servers)                     
-[Users & Roles](Users-&-Groups)               
+[Users & Roles](Users-&-Roles)               
 [Results](Results) 
 [Campaigns](Campaigns)                                    
 [Emails](Emails)                 
