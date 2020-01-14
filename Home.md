@@ -5,7 +5,7 @@
 [Workspaces](Workspaces)                
 [Domains & Servers](Domains-&-Servers)                     
 [Users & Roles](Users-&-Roles)               
-[Results](Results) 
+[Results](Results)      
 [Campaigns](Campaigns)                                    
 [Emails](Emails)                 
 [Pages](Pages)                
