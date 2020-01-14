@@ -2,7 +2,7 @@
 [Installation](Installation)
 
 #### Components
-[Workspaces](Installation)                
+[Workspaces](Workspaces)                
 [Domains & Servers](Domains-&-Servers)                     
 [Users & Roles](Users-&-Roles)               
 [Results](Results) 
