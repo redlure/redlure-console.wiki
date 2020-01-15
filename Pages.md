@@ -8,7 +8,7 @@ Templates have three requirements to function the way you want, assuming you are
 4. The HTML form must include a button that submits the form (i.e. `input` tag with `type="submit"`)
 
 Example:
-```
+```html
 <form action="{{ next_url }}" method="POST">
     <input class="input-box" name="username">
     <input class="input-box" name="password"> 
@@ -18,3 +18,42 @@ Example:
 
 ## Chaining Templates
 The `{{ next_url }}` variable is used within page templates to direct visitors to the next phishing template in sequence.
+
+## Serving a payload
+When you configure a campaign you can optionally select a payload you've uploaded to your server/worker and set a URL path for it to be served at. A link to the payload route can be sent directly via email or it can be referenced as a variable in your HTML page template, in 1 of 2 ways:
+1. Automatically download file when your page is browsed to
+2. Download the file when a button is pressed or another action is taken
+
+### Auto-Download
+To drop a payload when a visitor hits your redlure page, add the `{{ serve_payload }}` to your HTML page template. Example:
+```html
+<!DOCTYPE html>
+<html class="html__responsive">
+<head></head>
+<body>
+
+     <!-- SNIPPED HTML CONTENT -->
+
+</body>
+
+{{ serve_payload }}
+
+</html>
+```
+ When your page is rendered the variable with be replaced with:
+ `<meta http-equiv="refresh" content="0; url=http[s]://yourdomain.com/custom/payload/path?id=[visitor_id]">`
+This could be done by other means, such as directly inserting the `<meta>` tag in the page template, but I've found this will usually throw WYSISYG editors for a loop when previewing your page.
+### Download on Action
+If you want to place your payload download behind a click using a button or hyperlink, you can use the `{{ payload_url }}` within your page template. Example:
+```html
+<form action="{{ payload_url }}" method="GET">
+    <button class="submit" type="submit">Download</button>
+</form>
+
+<!-- OR -->
+
+<p><a href="{{ payload_url }}" style="cursor: pointer;">Click here</a> if the download does not begin.</p>
+```
+
+
+
