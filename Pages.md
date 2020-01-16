@@ -19,7 +19,7 @@ Example:
 ## Chaining Templates
 The `{{ next_url }}` variable is used within page templates to direct visitors to the next phishing template in sequence.
 
-## Serving a payload
+# Serving a payload
 When you configure a campaign you can optionally select a payload you've uploaded to your server/worker and set a URL path for it to be served at. A link to the payload route can be sent directly via email or it can be referenced as a variable in your HTML page template, in 1 of 2 ways:
 1. Automatically download file when your page is browsed to
 2. Download the file when a button is pressed or another action is taken
