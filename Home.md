@@ -1,5 +1,6 @@
 ### Table of Contents  
-[Installation](Installation)
+[Installation](Installation)                                       
+[Recommended Firewall Setup](Recommended-Firewall-Setup)
 
 #### Components
 [Domains & Servers](Domains-&-Servers)                     
