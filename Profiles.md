@@ -1,1 +1,1 @@
-< add info >
+The profiles component is where you configure the account and mail server you are sending emails with, as well as, who the sender will appear as upon email receipt.
