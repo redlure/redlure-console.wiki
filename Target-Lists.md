@@ -10,11 +10,11 @@ Olivia,Dunham,odunham@massivedynamic.com
 Peter,Bishop,pbishop@massivedymanic.com
 Philip Broyles,pbroyles@massivedynamic.com
 ```
+
+```
 email
 wbishop@massivedynamic.com
 odunham@massivedynamic.com
 pbishop@massivedymanic.com
 pbroyles@massivedynamic.com
-```
-
 ```
