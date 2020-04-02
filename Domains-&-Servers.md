@@ -20,5 +20,5 @@ Add domains you own and phish from here. Only domains that resolve to an IP addr
 ## Functions
 The domains page offers the following functions:
 * Edit certs - add the paths to SSL cert and key files. These locations will be checked when you configure a campaign to run using this domain with SSL
-* Generate certs - Generate or renew SSL certificates using LetsEncrypt. This will only work if the domain resolves to an IP address of one of your servers.
+* Generate certs - Generate or renew SSL certificates using LetsEncrypt. This will only work if the domain resolves to an IP address of one of your servers. Certs will be generated on the worker the domain currently resolves to.
 * Refresh DNS - Check if the IP address the domain points to has changed
