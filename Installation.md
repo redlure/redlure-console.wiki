@@ -12,3 +12,6 @@ sudo pipienv ./redlure-server.py
 Make changes to `config.py`:
 * Set `CERT_PATH` and `KEY_PATH` to custom SSL certificates (recommended)
 * Set the value of `SECRET_KEY` (a suggested random value will be given on startup if not set)
+
+## Default Login
+Use the username `admin` and the password `redlure` the first time you log in.
