@@ -1,1 +1,1 @@
-< add info >
+The campaigns page is used to create and manage new phishing campaigns within the workspace.
