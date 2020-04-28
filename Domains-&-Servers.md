@@ -7,7 +7,7 @@ Stand up [redlure-workers](https://github.com/redlure/redlure-worker) on separat
 ## Functions
 The servers page offers the following functions:
 * Listening ports - This checks which ports on the server are currently listening. Equivalent of running `netstat -ntlp` on the host
-* Upload files - Upload or delete files from a resource folder (specified in the worker's config file) on the server. Payloads added here can be selected to be served during the campaign at a custom URL to be used with the `{{ payload_url }}` variable
+* Upload files - Upload or delete files from a resource folder (specified in the worker's config file) on the server. Payloads added here can be selected to be served during the campaign at a custom URL to be used with the `{{ payload_url }}` or `{{ serve_payload }}` variables
 * Refresh status - Checks if the server/console can communicate with the worker. A status of _Mismatching API Key_ indicates the API key needs to be updated in the worker's config file
 
 
