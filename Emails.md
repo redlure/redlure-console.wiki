@@ -6,7 +6,7 @@ Variables can be used within your email templates to insert text when sent that 
 * `{{ lname }}` - The last name of the recipient
 * `{{ name }}` - First and last name of the recipient
 * `{{ id }}` - The unique tracking ID used to identify each recipient
-* `{{ url}}` - The URL to your initial landing page (`http[s]://yourdomain.com/custom/page1/path?id={{ id }}`)
+* `{{ url }}` - The URL to your initial landing page (`http[s]://yourdomain.com/custom/page1/path?id={{ id }}`)
 * `{{ payload_url }}` - The URL to your payload, assuming a payload will be configured for your campaign (`http[s]://yourdomain.com/custom/payload/path?id={{ id }}`)
 
 
