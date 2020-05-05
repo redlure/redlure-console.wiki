@@ -10,8 +10,8 @@ Templates have three requirements to function the way you want, assuming you are
 Example:
 ```html
 <form action="{{ next_url }}" method="POST">
-    <input class="input-box" name="username">
-    <input class="input-box" name="password"> 
+    <input class="input-box" name="username" type="text">
+    <input class="input-box" name="password" type="password"> 
     <input class="submit" type="submit" value="Sign In">
 </form>
 ```
