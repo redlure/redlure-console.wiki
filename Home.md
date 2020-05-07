@@ -20,4 +20,6 @@ redlure is meant to be a scalable phishing solution and there are several compon
 [Target Lists](Target-Lists)              
 [Profiles](Profiles)        
 
-## TODO          
+## Potential TODOs
+- [ ] Office365 Safe Links bypass (securityweek.com/phishers-use-new-method-bypass-office-365-safe-links)
+- [ ] Mail relay node (new API) so that the redlure-console IP doesn't get burned if sending through mail infrastructure other than your own 
