@@ -3,10 +3,10 @@ Requires Python3.7 and uses `pipenv` to manage dependencies. The server's functi
 
 ```
 pip3 install pipenv
-git clone https://github.com/redlure/redlure-server.git
-cd redlure-server
+git clone https://github.com/redlure/redlure-console.git
+cd redlure-console
 pipenv install
-sudo pipienv ./redlure-server.py
+sudo pipienv run ./redlure-console.py
 ```
 ## Configuration
 Make changes to `config.py`:
