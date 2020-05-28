@@ -34,7 +34,7 @@ When you configure a campaign you can optionally select a payload you've uploade
 To drop a payload when a visitor hits your redlure page, add the `{{ serve_payload }}` to your HTML page template. Example:
 ```html
 <!DOCTYPE html>
-<html class="html__responsive">
+<html>
 <head></head>
 <body>
 
