@@ -24,3 +24,4 @@ redlure is meant to be a scalable phishing solution and there are several compon
 - [ ] Office365 Safe Links bypass (securityweek.com/phishers-use-new-method-bypass-office-365-safe-links)
 - [ ] Add ability for workers to act as mail relays so that the redlure-console IP doesn't get burned if sending through mail infrastructure other than your own 
 - [ ] Add flexibility to workers to allow for different HTML templates (payload phish vs cred phish) based on the User-Agent it sees
+- [ ] Add ability to specify known IP ranges of defensive products (MS, Proofpoint, etc.) and allow workers to redirect these IPs to harmless sites instead of phishing sites
