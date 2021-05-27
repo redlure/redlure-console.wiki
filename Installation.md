@@ -9,6 +9,16 @@ cd redlure-console
 pipenv install
 sudo pipienv run ./redlure-console.py
 ```
+
+If you need to install Python3.7:
+```bash
+sudo apt update
+sudo apt install software-properties-common
+sudo add-apt-repository ppa:deadsnakes/ppa
+sudo apt install python3.7
+python3.7 --version
+```
+
 ## Configuration
 Make changes to `config.py`:
 * Set `CERT_PATH` and `KEY_PATH` to custom SSL certificates (recommended)
